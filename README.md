@@ -2,6 +2,8 @@
 
 **HTML 슬라이드 덱을 화면 그대로 PDF로 만듭니다. 링크는 그대로 눌리고, 글자는 그대로 검색됩니다.**
 
+*Turn an HTML slide deck into a PDF that looks exactly like the screen, with links that still click and text you can still search.*
+
 한국어 · [English](README.en.md)
 
 ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-6B5B95?style=flat-square)
